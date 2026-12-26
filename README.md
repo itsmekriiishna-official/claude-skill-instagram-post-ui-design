@@ -4,6 +4,14 @@ A Claude skill that turns a finished UI design (for example a Daily UI task) int
 
 By itsmekriiishna.
 
+## Preview
+
+Example output of this skill: Daily UI 010, Social Share (8 slides, 1080 x 1350, 4:5).
+
+![Carousel preview](preview.jpg)
+
+Instagram: https://www.instagram.com/itsmekriiishna/
+
 ## Install
 
 Clone this repo into your Claude skills folder:
@@ -17,5 +25,6 @@ On Windows the folder is `%USERPROFILE%\.claude\skills\`. Restart Claude Code, t
 ## What is inside
 
 - `SKILL.md`: rules, the 8-slide system, Figma build steps, Instagram scheduling steps.
+- `preview.jpg`: all 8 slides of the example post.
 
 Brand names, handles and the Figma link in the examples are the author's: replace them with your own.
